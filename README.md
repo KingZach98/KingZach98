@@ -49,6 +49,7 @@ I'm Zachery. I build Android and iOS apps and I'm pursuing an **M.Sc. in AI Engi
 
 | Project | What you'll find |
 | --- | --- |
+| [Booking System Advanced](https://github.com/BookingSystemAdvancedOrg) | I work on the Python backend for our team's restaurant reservation platform. I built AWS Lambda functions that [check table availability](https://github.com/BookingSystemAdvancedOrg/application/pull/43) and [let staff block tables from booking](https://github.com/BookingSystemAdvancedOrg/application/pull/42). |
 | [Packfolio RL](https://github.com/KingZach98/RL-Trading-Card-Pack-Investment-Simulator) | A Python simulator for sealed football card boxes. Our team compared a PPO agent with selling every box immediately and holding every box until the final month. |
 | [Battleship for Android](https://github.com/KingZach98/Battleship-game) | A multiplayer game built with Kotlin and Jetpack Compose. Players join a lobby, place their ships, and take turns firing at the opposing board. |
 | [Champions League for iOS](https://github.com/KingZach98/champions-league-iOS-App) | A Swift app for following matches, standings, and player stats, with a mini fantasy league for managing a team. |
