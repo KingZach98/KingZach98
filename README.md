@@ -1,4 +1,4 @@
-## 🚀 Software Developer | AI Engineering | Mobile Development
+## 🚀 Software Developer | AI Engineering 
 
 I'm Zachery. I build Android and iOS apps and I'm pursuing an **M.Sc. in AI Engineering at Jönköping University**. My work ranges from tracking cargo with an Android scanner to training a reinforcement learning agent to decide when to sell a trading card box.
 
